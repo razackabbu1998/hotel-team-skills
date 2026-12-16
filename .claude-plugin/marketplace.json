@@ -1,0 +1,20 @@
+{
+  "name": "msg2ai-hotel-team-skills",
+  "owner": {
+    "name": "MSG2AI",
+    "url": "https://msg2ai.xyz"
+  },
+  "metadata": {
+    "description": "Claude skills for independent and small-chain hotel teams",
+    "version": "1.0.0"
+  },
+  "plugins": [
+    {
+      "name": "hotel-team-skills",
+      "description": "8 Claude skills for hotel teams: General Manager, Front Office, Revenue Management, Finance and Controller, Food and Beverage, Housekeeping and Rooms, Sales and Marketing, and a Vibe Coder",
+      "source": "./",
+      "version": "1.0.0",
+      "category": "productivity"
+    }
+  ]
+}
